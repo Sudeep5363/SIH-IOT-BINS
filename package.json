@@ -1,12 +1,31 @@
 {
-  "name": "iot-bins-waste-detection",
+  "name": "sih-iot-bins",
+  "description": "AI-Powered Intelligent Waste Management System for Temples - Smart India Hackathon 2025",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "author": "Sudeep",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sudeep5363/SIH-IOT-BINS.git"
+  },
+  "keywords": [
+    "waste-management",
+    "ai-detection",
+    "iot",
+    "temples",
+    "smart-india-hackathon",
+    "yolo",
+    "tensorflow",
+    "react",
+    "3d-visualization"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "lint": "echo 'Add ESLint for linting'"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.7",
@@ -17,7 +36,6 @@
     "@tensorflow/tfjs": "^4.22.0",
     "lucide-react": "^0.555.0",
     "onnxruntime-web": "^1.23.2",
-    "pip": "^0.0.1",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "recharts": "^3.5.1",
@@ -29,5 +47,9 @@
     "@vitejs/plugin-react": "^5.0.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
   }
 }
